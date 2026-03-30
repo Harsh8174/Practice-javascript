@@ -1,0 +1,24 @@
+<script>
+var arr = [];
+arr.length=3;
+  
+ for(var i=0;i<(arr.length);i++){
+    arr[i]=[];
+   // document.write("<br> Array elements : "+arr);
+ 
+    for(var j=0;j<(arr.length);j++){
+        arr[i][j]=parseInt(prompt("Enter Element of array"));
+    }
+ 
+ }
+
+ arr.forEach((i)=>{
+   i.forEach((j)=>{
+      document.write("Elements = "+j);
+   })
+   document.write("<br>");
+ })
+
+
+
+</script>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function myfun(){
+           
+           var p1=document.getElementById('p1');
+           var show=document.getElementById('show');
+         if(show.value == 'true')
+         {p1.innerHTML="Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus odio aliquid  illo doloribus ut tenetur consectetur distinctio. Magni ea omnis tenetur et nihil esse vero minus obcaecati inventore officia?"          
+          show.innerHTML="Hide";  
+          show.value='false';
+      }
+      else{
+        p1.innerHTML="";
+        show.value='true';
+        show.innerHTML="Show";
+      }
+    }
+    </script>
+</head>
+<body>
+   
+   <p id="p1"></p>
+     <br>
+     <button id="show" value="true" onclick="myfun()">Show</button>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!--Count total number of elements in an array.
+Find the maximum and minimum element in an array.
+Calculate the sum and average of array elements.
+Sort an array in ascending order.
+Count how many even and odd numbers are in the array
+Find duplicate elements in an array.
+Merge two arrays into one.-->
+ <script>
+    
+//var arr = [41,82,33,4,55]
+//var count =0;
+    // for(i=0;i<(arr.length);i++){
+    //     count++;
+    // }
+//alert(count);
+
+
+
+//     var max = arr[0];
+//     var min = arr[0];
+// for(var i=1;i<(arr.length);i++){
+//     if(arr[i]>max)
+// {
+//     max=arr[i];
+// }
+// else if(arr[i]<min) {
+//     min=arr[i];
+// }
+   
+// }
+// document.write("minimum element : "+min);
+// document.write("<br>maximum element : "+max);
+
+// //sum averag
+// var sum = arr[0];
+// var avg=0
+// for(var i=1;i<(arr.length);i++){
+//    sum = sum + arr[i];
+//    avg = (sum)/(arr.length);
+// }
+// document.write("Sum = "+sum);
+// document.write("<br>Avg = "+avg);
+
+// ascending order
+//66,55,88
+// var arr = [41,82,33,4,55]
+// var temp=0;
+// for(var i=0;i<(arr.length);i++){
+//     for(var j=0;j<(arr.length)-1;j++){
+//           if(arr[i]>arr[j+1]){
+//           temp = arr[i];
+//           arr[i]=arr[j+1];
+//           arr[j+1]=temp;
+//           }
+//     }
+// }
+// document.write("Element = "+arr);
+
+//var arr = [41,82,33,4,55]
+// var even=0;
+// var odd=0;
+// for(var i=0;i<(arr.length);i++){
+
+//     if(arr[i]%2==0){
+//         even++;
+//     }else if(arr[i]%2==1){
+//         odd++;
+//     }
+
+
+//     }
+
+// document.write("even = "+even);
+// document.write("<br>odd = "+odd);
+
+// var arr = [1,2,5,60];
+// var arr1 = ["sunil",653,74,14];
+
+// for (var i = 0; i < arr1.length; i++) {
+//     arr[arr.length] = arr1[i];   // push manually
+// }
+
+// document.write("Merged Array: " + arr);
+
+var arr = [1,5,7,2,3]
+
+var arr = arr.map((element)=>{
+      var square =  Math.pow(element,2);
+      return square;
+})
+document.write("<br> Result :  "+arr);
+document.write("<br> Result :  "+typeof arr);
+
+var arr = arr.filter((element)=>{
+    var even = (element % 2==0)? element : "";
+    return even;
+})
+document.write("<br> Result :  "+arr);
+document.write("<br> Result :  "+typeof arr);
+
+var arr1 = [1,5,7,2,3]
+
+var arr1 = arr1.reduce((element,i)=>{
+      return element+i;
+})
+document.write("<br> Result :  "+arr1);
+document.write("<br> Result :  "+typeof arr1);
+
+var arr1 = [14,52,47,82,33]
+
+var arr1 = arr1.find((element)=>{
+      return element>50;
+})
+document.write("<br> Result :  "+arr1);
+document.write("<br> Result :  "+typeof arr1);
+
+ </script>

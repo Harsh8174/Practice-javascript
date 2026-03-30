@@ -1,0 +1,74 @@
+<!----Validation through Alert-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function validate(){
+      
+            var name = document.getElementById("username");
+            if(name.value.trim() == "")
+        {
+            alert("Username required");
+            name.focus();
+            return false;
+        }
+            var mail = document.getElementById("email");
+            if(mail.value.trim() == "")
+        {
+            alert("Email required");
+            mail.focus();
+            return false;
+        }
+            var male=document.getElementById("male");
+            var female=document.getElementById("female");
+            if(male.checked==false && female.checked == false){
+                alert("Gender Required");
+                return false;
+            }     
+        var date=document.getElementById("dob");
+        if(dob.value == "" )
+        {
+          alert("Enter Dob");
+          return false;
+        }
+       
+        
+        var subject = document.getElementById("subject");
+        if(subject.selectedIndex==0){
+            alert("subject not selected");
+            return false;
+        }
+        return true;
+    }
+    
+    </script>
+</head>
+<body>
+    <form action="welcome.html" onsubmit="return validate()">
+        <span>Username :</span><br>
+        <input type="text" id="username" placeholder="Enter the Username Here:"><br><br>
+         <span>Email id :</span><br>
+        <input type="email" id="email"  placeholder="Enter the Email Here:"><br><br>
+         <span>Select Gender :</span><br> 
+        <input type="radio" id="male" name="gender" >
+         <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" >
+         <label for="female">Female</label><br><br>
+          <span>Enter dob :</span><br> 
+         <input type="date" id="dob"><br><br>
+         <span>Subject :</span><br> 
+         <select id="subject" name="subject">
+            <option value="">select the subject</option>
+            <option value="C language">C Language</option>
+            <option value="C #">C #</option>
+            <option value="C++">C++</option>
+            <option value="PhP">PHP</option>
+            <option value="Java">Java</option>
+         </select><br><br>
+         <input type="submit" id="submit">
+    </form>
+</body>
+</html>

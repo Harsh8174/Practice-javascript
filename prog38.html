@@ -1,0 +1,23 @@
+<!--Write a program to find sum of digits until single digit (digital root)-->
+<script>
+function myfun(){
+    
+
+var num=parseInt(prompt("Enter a number:"));
+var i=num;
+var x=0;
+var result=0
+var l=0;
+while(i!=0){
+    x+=i%10;
+    i=parseInt(i/10);
+}
+ while(x!=0){
+       result += x%10
+         x=parseInt(x/10);
+        l=result;
+        }
+document.write("The sum of the digits is: "+l);
+}
+myfun();
+</Script>

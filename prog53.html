@@ -1,0 +1,24 @@
+ <script>
+    var i=1;
+    var a=0;
+    var count=0;
+    var num=0;
+    function myfun(){
+    for(i=1;i<=1000;i++){
+         num=i;
+        while(num>0)
+    {
+        a=num%10;
+        if(a==7){
+            count++;
+           break;
+        }
+        num=parseInt(num/10);
+        
+    }
+    }
+    document.write("numbers = "+count);
+    }    
+    
+    myfun();
+</script> 

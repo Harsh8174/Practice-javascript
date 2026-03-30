@@ -1,0 +1,45 @@
+<script>
+//Array of Objects
+
+var obj = [
+    {
+       Name : "Andrew Anderson",
+       Age : 20
+    }
+    ,
+     {
+       Name : "Peter Parker",
+       Age : 26
+    }
+    ,
+     {
+       Name : "Peterson",
+       Age : 28
+    }
+]
+/* document.write("<br>Typeof first element "+typeof obj[0]);
+document.write("<br>Name : "+obj[0].Name);
+document.write("<br>Age : "+obj[0].Age);
+document.write("<br>Name : "+typeof obj[0].Name);
+document.write("<br>Age : "+typeof obj[0].Age);
+
+document.write("<br><br>Typeof first element "+typeof obj[1]);
+document.write("<br>Name : "+obj[1].Name);
+document.write("<br>Age : "+obj[1].Age);
+document.write("<br>Name : "+typeof obj[1].Name);
+document.write("<br>Age : "+typeof obj[1].Age);
+
+for(var index in obj){
+    for(var key in obj[index])
+        {
+        document.write("<br>typeof key : "+typeof key);
+        }
+    
+} */
+
+for(var i=0;i<obj.length;i++){
+    document.write("<br> Name : "+obj[i].Name);
+    document.write("<br> Age : "+obj[i].Age);
+}
+
+</script>

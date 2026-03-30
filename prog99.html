@@ -1,0 +1,34 @@
+<!-- concept of promises -->
+<script>
+     function gotoroom(){
+          return new Promise((x,y)=>{
+             x("go to room");
+          })
+     }
+     function removegarbage(){
+          return new Promise((x,y)=>{
+             //x("remove garbage");
+             y(new Error("err"));
+          })
+     }
+     function wonprize(){
+        return new Promise((x,y)=>{
+             x("Won Prize");
+          })
+     }
+     gotoroom().then((msg)=>{
+        console.log(msg);
+     }).catch((msg)=>{
+        console.log(msg);
+     })
+     removegarbage().then((msg)=>{
+        console.log(msg);
+     }).catch((msg)=>{
+        console.log(msg);
+     })
+     wonprize().then((msg)=>{
+        console.log(msg);
+     }).catch((msg)=>{
+        console.log(msg);
+     })
+</script>

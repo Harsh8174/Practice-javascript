@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+<script>
+   // var amount = document.getElementById("amount");
+   
+  function Calculatebill(q,p,field){  
+     var amount = document.getElementsByClassName("amount");
+     return amount[field].value=p*q;
+
+  }
+  function calculate(){
+     var gst = document.getElementById('gst');
+     var amt1 = document.getElementById('amt1');
+     var amt2 = document.getElementById('amt2');
+     var amt3 = document.getElementById('amt3');
+     var total = document.getElementById('total');
+     var amtsum=0;
+     amtsum+= parseInt( amt1.value )+ parseInt( amt2.value )+ parseInt( amt3.value ) ;
+   // alert(amtsum);
+   //alert(gst.value); 
+    var total1 = ((gst.value/100)*amtsum) + amtsum;
+  //  alert(total1);
+    total.value = total1;
+      
+  }
+</script>
+</head>
+<body>
+  <center><h2>Bill Generation</h2>
+  <table border="1" cellspacing="0" cellpadding="10">
+    <tr><th>Item No</th>
+      <th>Item Name</th>
+        <th>Item Quantity</th>
+          <th>Item Price per piece</th>
+            <th>Amount</th>
+            </tr>
+            <tr>
+              <td>1.</td>
+              <td>Soap</td>
+              <td><input id="q1"   onkeyup="Calculatebill(q1.value,p1.value,0)"placeholder="Enter Quantity" type="number"></td>
+                <td><input id="p1" onkeyup="Calculatebill(q1.value,p1.value,0)" placeholder="Enter Price" type="number"></td>
+                  <td><input class="amount" id="amt1" readonly placeholder="Enter Quantity" type="number"></td>
+            </tr>
+            <tr>
+              <td>2.</td>
+              <td>Butter</td>
+              <td><input id="q2" onkeyup="Calculatebill(q2.value,p2.value,1)"  placeholder="Enter Quantity" type="number"></td>
+                <td><input id="p2" onkeyup="Calculatebill(q2.value,p2.value,1)"  placeholder="Enter Price" type="number"></td>
+                  <td><input id="amt2" class="amount" readonly placeholder="Enter Quantity" type="number"></td>
+            </tr>
+            <tr>
+              <td>3.</td>
+              <td>Almond</td>
+              <td><input id="q3"  onkeyup="Calculatebill(q3.value,p3.value,2)" placeholder="Enter Quantity" type="number"></td>
+                <td><input id="p3" onkeyup="Calculatebill(q3.value,p3.value,2)" placeholder="Enter Price" type="number"></td>
+                  <td><input id="amt3" class="amount" readonly placeholder="Enter Quantity" type="number"></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>GST</td>
+              <td><input id="gst" onkeyup="calculate()" placeholder="Enter Quantity" type="number"></td>
+                <td>Total</td>
+                  <td><input id="total" readonly placeholder="Enter Quantity" type="number"></td>
+            </tr>
+  </table>
+  </center>
+</body>
+</html>

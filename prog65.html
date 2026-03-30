@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form{
+            border: 2px solid black;
+            background-color: wheat;
+            width: fit-content;
+            margin: auto;
+            padding: 40px;
+        }
+    </style>
+
+    <script>
+        function validate(){
+            var name= "";
+            var number="";
+            var dob = "";
+            var email="";
+            var gender="";
+            var subject="";
+            name = Username();
+             if(name!=true)
+        {
+            return false;
+        }
+        else {
+               number =Usernumber();
+               if(number != true){
+                return false;
+               }
+               else {
+                    dob = DOB();
+                    if(dob!=true){
+                        return false;
+                    }
+                    else{
+                       email=Useremail();
+                        if(email!=true){
+                            return false;
+                        }
+                        else{
+                         gender = Usergender();
+                         if(gender!=true){
+                            return false;
+                         }
+                         else{
+                            subject=Usersubject();
+                            if(subject!=true){
+                                return false;
+                            }
+                            else{
+                                return true;
+                            }
+                         }
+                        }
+                    }
+               }
+        }
+             
+        };
+
+        function Username(){
+            var username=document.getElementById('username');
+            var udisplay=document.getElementById('udisplay');
+            
+            if(username.value==""){
+                udisplay.innerHTML="Username required";
+                udisplay.style.color = "red";
+                return false;
+             }
+            else{
+                udisplay.innerHTML="";
+                return true;
+            }
+        }
+
+        function Usernumber(){
+            var usernumber=document.getElementById('usernumber');
+            var ndisplay=document.getElementById('ndisplay');
+            
+            if(usernumber.value==""){
+                ndisplay.innerHTML="Usernumber required";
+                ndisplay.style.color = "red";
+                return false;
+             }
+            else{
+                ndisplay.innerHTML="";
+                return true;
+            }
+        }
+        function DOB(){
+            var userdob=document.getElementById('userdob');
+            var ddisplay=document.getElementById('ddisplay');
+            if(userdob.value==""){
+                ddisplay.innerHTML="Date of Birth Required";
+                ddisplay.style.color = "red";
+                return false;
+            }
+            else{
+                ddisplay.innerHTML="";
+                return true;
+            }
+        }
+         
+        function Useremail(){
+            var useremail=document.getElementById('useremail');
+            var edisplay=document.getElementById('edisplay');
+            if(useremail.value==""){
+                edisplay.innerHTML="Email Required";
+                edisplay.style.color = "red";
+                return false;
+            }
+            else{
+                edisplay.innerHTML="";
+                return true;
+            }
+        }
+
+        function Usergender(){
+            var usergender=document.getElementById('useremail');
+            var gdisplay=document.getElementById('gdisplay');
+            var male=document.getElementById('male');
+            var female=document.getElementById('female');
+            if(male.checked==false && female.checked==false){
+                gdisplay.innerHTML="Gender Required";
+                gdisplay.style.color = "red";
+                return false;
+            }
+            else{
+                gdisplay.innerHTML="";
+                return true;
+            }
+        }
+
+        function Usersubject(){
+            // var math = document.getElementById('Math');
+            // var science = document.getElementById('Science');
+            // var socialscience = document.getElementById('Social Science');
+            // var Hindi=document.getElementById('Hindi');
+            var subject = document.getElementById('subject');
+            var sdisplay=document.getElementById('sdisplay');
+            if(subject.selectedIndex==0){
+                   sdisplay.innerHTML="Select Your Subject";
+                   sdisplay.style.color="red";
+                    return false;
+                }
+            else
+            {
+                sdisplay.innerHTML="";
+                return true;
+            }
+        }
+    </script>
+</head>
+<body>
+   <center><h1>Student Form</h1></center> 
+    <form action="welcome.html" onsubmit="return validate()">
+   
+    <span><b>Username:</b></span>
+    <input id="username" type="text" placeholder="Enter Username Here" onkeyup=" Username()">
+    <span id="udisplay">*</span>
+    
+    <br><br><br>
+    
+    <span><b>Usernumber:</b></span>
+    <input id="usernumber" type="text" placeholder="Enter Usernumber Here" onkeyup="Usernumber()">
+    <span id="ndisplay">*</span>
+    
+    <br><br><br>
+
+     <span><b>DOB:</b></span>
+    <input id="userdob" type="date" onchange="DOB()">
+    <span id="ddisplay">*</span>
+
+    <br><br><br>
+
+     <span><b>Useremail:</b></span>
+    <input id="useremail" type="email" placeholder="Enter Your Email Here" onkeyup="Useremail()">
+    <span id="edisplay">*</span>
+
+    <br><br><br>
+
+    <span><b>Select Your Gender:</b></span>
+    <input id="male" name="gender" type="radio" onclick="Usergender()">
+    <label for="male">Male</label>
+    <input id="female" name="gender" type="radio" onclick="Usergender()">
+    <label for="female">Female</label>
+    <span id="gdisplay">*</span>
+
+    <br><br><br>
+
+    <span><b>Select Your subject:</b></span>
+    <select id="subject" style="width: 140px;" onchange="Usersubject()">
+        <option id="">Select your Subject </option>
+         <option id="Math">Math </option>
+          <option id="Science"> Science </option>
+           <option id="Social Science">Social Science </option>
+            <option id="Hindi">Hindi</option>
+    </select>
+    <span id="sdisplay">*</span>
+
+    <br><br><br>
+    <input type="submit">
+      <input type="reset">
+
+
+    </form>
+</body>
+</html>

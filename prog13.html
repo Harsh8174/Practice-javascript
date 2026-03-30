@@ -1,0 +1,21 @@
+<!--Number Pattern-->
+<script>
+    function Number(){
+        var rows=prompt("Enter the number of rows ");
+        if (isNaN(rows) || rows==null){
+            alert("Enter valid number please!");
+        }
+        else
+        {
+            for(i=1;i<=rows;i++)
+            {
+      //  var str="";
+         for(j=1;j<i;j++){
+            document.write(""+j);
+         }
+         document.write(i+"<br>");
+            }
+        }
+    }
+    Number();
+</script>

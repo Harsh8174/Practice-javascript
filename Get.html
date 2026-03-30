@@ -1,0 +1,56 @@
+<!-- Q2: Display List of Posts (GET)
+
+👉 Fetch posts and show them in list format
+
+Task:
+
+API: /posts
+Display first 5 posts
+Show title inside <ul><li> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+function myfun(){
+    var xttp = new XMLHttpRequest();
+    var method = "GET";
+    var url = "https://jsonplaceholder.typicode.com/posts";
+    var async_status = true;
+    xttp.open(method,url,async_status);
+    xttp.send();
+    xttp.onreadystatechange = function(){
+      if(xttp.readyState==4 && xttp.status==200){
+    console.log(xttp.readyState);
+    console.log(xttp.status);
+    var data = JSON.parse(xttp.responseText);
+    console.log( typeof data);
+    console.log(data);
+       var post = document.getElementById('post');
+        var x= data.length;
+        for(var i=0;i<x;i++){
+           if(i<5){
+           for(var key in data[i])
+           {
+            if(key=='title'){
+                post.innerHTML+="<br><li>"+key+"   :   "+data[i][key]+"</li>";
+            }
+           }
+            }
+           }
+        }
+      }
+    }
+
+</script>
+</head>
+
+<body onload="myfun()" >
+ <ul id="post">
+    
+ </ul>
+  
+</body>
+</html>

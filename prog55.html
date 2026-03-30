@@ -1,0 +1,21 @@
+<script>
+// Create a constructor function Person with properties name and age.
+// Add a method greet() using prototype that prints
+// "Hello, my name is <name>".
+
+    function Person(){
+       // var name="Harsh";//this are consider as local varible 
+       // var age = "23";
+        this.name = "Harsh";//consider as property of Person Constructor 
+    }
+    Person.prototype.address="Indore";
+    Person.prototype.greet = function(){
+        alert(age);
+       // alert(address);
+        document.write("Hello,my name is "+name);
+    }
+    
+    var p1=new Person();
+    p1.greet();
+
+</script>

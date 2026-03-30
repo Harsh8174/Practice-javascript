@@ -1,0 +1,28 @@
+<script>
+    //reverse array 
+
+    var arr = [];
+     
+    function normalarray(){
+   var size =parseInt(prompt("Enter the Size of Array"));
+    for(var i=0;i<size;i++){
+        arr[i]=parseInt(prompt("Enter Elements in array"));
+    }
+    document.write("<br>Elements in array = "+arr);
+}
+
+function reversearray(arr){
+    
+    var temp=0;
+    for(var i=0;i<((arr.length)/2);i++){
+        temp=arr[((arr.length)-i)-1];
+        arr[((arr.length)-i)-1]=arr[i];
+        arr[i]=temp;
+    }
+    return arr;
+}
+normalarray();
+
+//reversearray(arr);
+ document.write("<br>Elements in Reverse  array = "+reversearray(arr));
+</script>

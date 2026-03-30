@@ -1,0 +1,24 @@
+<script>
+    var arr=[];
+    // var size = parseInt(prompt("Enter the size of array "));
+    // for(var i=0;i<size;i++){
+    //     arr[i]=[]
+    //   for(var j=0;j<size;j++){
+    //     arr[i][j]=parseInt(prompt("Enter Element here"));
+    // document.write(arr[i][j]+"&nbsp;&nbsp;");  
+    // }
+    //   document.write("<br>");
+    var row = parseInt(prompt("Enter row "));
+    var coloumn =parseInt(prompt("Enter coloumn"));
+    var sum=0;
+    for(var i=0;i<row;i++){
+        arr[row]=[]
+        for(var j=0;j<coloumn;j++){
+            arr[row][coloumn]=parseInt(prompt("Enter elements"));
+           sum+=arr[row][coloumn];
+           document.write(arr[row][coloumn]);
+        }
+        document.write("<br>");
+    }
+    document.write("<br> sum of all element = "+sum);
+</script>

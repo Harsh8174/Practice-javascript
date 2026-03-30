@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function myfun(){
+        
+       var id1 = document.getElementById('i1');
+       id1.style.backgroundColor="red";
+       
+}
+ function myfun1(){
+        
+      
+         document.getElementById('i2').value="blur";
+         // document.getElementById('i3').value="changed";
+}
+function myfun2(){
+        
+      
+         //document.getElementById('i2').value="blur";
+          document.getElementById('i3').value="changed";
+}
+
+    </script>
+</head>
+<body>
+    <!-- <input onkeyup="myfun()" type="text" placeholder="Enter text">
+    <br>
+    <input onkeypress="myfun()" type="text" placeholder="Enter text">
+    <br>
+    <input onkeydown="myfun()" type="text" placeholder="Enter text">
+    <br> -->
+
+    <input id="i1" onfocus="myfun()" type="text" placeholder="Enter text">
+    <br>
+    <input id="i2" onblur="myfun1()" type="text" placeholder="Enter text">
+    <br>
+    <input id="i3" value="hasrj" onchange="myfun2()" type="text" placeholder="Enter text">
+    <br>
+</body>
+</html>

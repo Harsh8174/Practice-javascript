@@ -1,0 +1,32 @@
+<!--Write a program to find the largest digit in a number.-->
+<script>
+var Largestdigi = function (){
+          var num=parseInt(prompt("Enter the number :"));
+          if(isNaN(num) || num==null){
+            alert("Please Enter valid Number");
+          }   
+         else
+         {
+         var i=num;
+       var k=0;
+         var x=0;
+         while(i!=0)
+         {
+        //    var k=0;
+            k=i%10;
+           
+         //  x++;
+         if(k>x)
+         {
+            x=k;
+         } 
+           i=parseInt(i/10);
+         }
+          document.write("k ="+x);
+         }
+}
+Largestdigi();
+
+
+
+</script>

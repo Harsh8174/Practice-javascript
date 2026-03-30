@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function factorial(){
+            var num=document.getElementById('number');
+            var fact=1;
+            for(var i=1;i<=num.value;i++){
+                fact = fact * i;
+            } 
+            num.value=fact;
+        }
+    </script>
+</head>
+<body>
+    <h1>Find Factorial of Number</h1>
+    <input type="number" id="number" placeholder="Enter to find Factorial">
+    <button onclick="factorial()">Calculate</button>
+</body>
+</html>

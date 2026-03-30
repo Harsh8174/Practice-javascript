@@ -1,0 +1,24 @@
+<!-- Create a constructor Car with properties brand and model.
+Add a prototype method showCar() that displays "Brand: <brand>, Model: <model>". -->
+    <script>
+        function car(brand,model){
+            this.brand=brand;
+            this.model=model;
+        }
+        car.prototype.showcar=()=>{
+            document.write("<br>Brand = "+this.brand);
+            document.write("<br>Model = "+this.model);
+        }
+        // var brand=prompt("Enter car brand ") ;
+        // var model=prompt("Enter car model");
+        var obj1=new car(brand=prompt("Enter car brand "), model=prompt("Enter car model"));
+        obj1.showcar();
+        var obj2=new car(brand=prompt("Enter car brand "), model=prompt("Enter car model"));
+         obj2.showcar();
+        var obj3=new car(brand=prompt("Enter car brand "), model=prompt("Enter car model"));
+         obj3.showcar();
+         var obj4=new car(brand=prompt("Enter car brand "), model=prompt("Enter car model"));
+         obj4.showcar();
+         var obj5=new car(brand=prompt("Enter car brand "), model=prompt("Enter car model"));
+         obj5.showcar(); 
+    </script>

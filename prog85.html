@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>stopwatch</h2>
+    <div>
+        <span id="min">00&nbsp;&nbsp;:&nbsp;&nbsp;</span>
+        <span id="sec">00&nbsp;&nbsp;:&nbsp;&nbsp;</span>
+        <span id="milli">00</span>
+        <br>
+        <button id="start">Start</button>
+        <button id="stop">Stop</button>
+        <button id="reset">Reset</button>
+    </div>
+</body>
+<script>
+    var Start=document.getElementById('start');
+    var Stop=document.getElementById('stop');
+    var Reset=document.getElementById('reset');
+    Stop.addEventListener('click',()=>{
+              watch=false;
+              stopwatch(watch);
+            
+             document.getElementById('start').innerHTML="Resume"
+              document.getElementById('stop').innerHTML="Pause"
+    })
+    Start.addEventListener('click',function(){
+         watch=true;
+         stopwatch(watch);
+         setInterval(stopwatch,10);
+         });
+    reset.addEventListener('click',()=>{
+         mincount=0;
+         millicount=0;
+         seccount=0;   
+         sec.innerHTML="0"+seccount+"&nbsp;&nbsp;:&nbsp;&nbsp;";
+         milli.innerHTML="0"+millicount;
+         min.innerHTML = "0"+mincount+"&nbsp;&nbsp;:&nbsp;&nbsp;";
+          document.getElementById('start').innerHTML="Start"
+              document.getElementById('stop').innerHTML="Stop"
+    })
+         
+ var min=document.getElementById('min');
+         var sec=document.getElementById('sec');
+         var milli=document.getElementById('milli');
+         var mincount=0;
+         var millicount=0;
+         var seccount=0;
+         var watch;
+ function stopwatch(){
+      if(watch){
+      millicount++;
+       console.log(millicount);
+       if(millicount>=99){
+         millicount=0;  
+         seccount++;
+         if(seccount==59){
+            seccount=0;
+            mincount++;
+         }
+         else{
+            sec.innerHTML=(seccount<9)? "0"+seccount+"&nbsp;&nbsp;:&nbsp;&nbsp;" : seccount+"&nbsp;&nbsp;:&nbsp;&nbsp;";
+         }  
+       } 
+       else
+       {  
+      milli.innerHTML=(millicount<9)?"0"+millicount : millicount;
+      
+       }  
+        
+      
+    }
+    
+}
+
+</script>
+</html>

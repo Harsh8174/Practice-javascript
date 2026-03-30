@@ -1,0 +1,33 @@
+<!--Write a program to check whether a number is a strong number.-->
+<script>
+    function myfun(){
+        var num=parseInt(prompt('Enter number :'));
+        var i=num;
+        var x=0;
+        var strgnum=0;
+        
+        var num2=0;
+        while(i!=0){
+            var fact=1;
+           x=i%10;//123%10=3,12%10=2
+           for(n=1;n<=x;n++)//1<=3,2<=3,3<=3,1<=2,2<=2
+           {
+            fact=fact*n;//i1-fact=1*1=1,i2-fact=1*2=2,i3-fact=2*3=6,//i1-fact=1*1=1,i2-fact=1*2=2
+           // document.write('Factorial of digit '+x+'='+fact+'<br>');
+            strgnum =fact;//i1 strgnum=1,i2=2,i3-6,i1-1,i2-2
+           }
+          num2+=strgnum;
+           i=parseInt(i/10);
+        }
+        if(num2==num)
+        {
+            document.write('Number is strong number <br>')
+        }
+        else
+        {
+            document.write('Number is not strong number<br>')
+        }
+        document.write('strgnum = '+num2);
+    }
+    myfun();
+    </script>

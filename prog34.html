@@ -1,0 +1,24 @@
+<!--Write a program to reverse a number without converting it to string.-->
+<script>
+
+function reverseNumber(){
+
+var num = parseInt(prompt("Enter a number :"));
+var i = num;
+var rev = 0;
+
+while(i != 0)
+{
+    var digit = i % 10;      // get last digit
+    rev = rev * 10 + digit;  // build reversed number
+    i = parseInt(i / 10);    // remove last digit
+}
+
+document.write("Original Number : " + num + "<br>");
+document.write("Reversed Number : " + rev);
+
+}
+
+reverseNumber();
+
+</script>

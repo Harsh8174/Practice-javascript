@@ -1,0 +1,44 @@
+<script>
+    //In Many ways we can access properties of object'
+
+    //first create
+    var obj={}
+    //firts way
+    obj.fname="Andrew Anderson"
+    obj.age=54
+    document.write("<br>Name :"+obj.fname);
+    document.write("<br>Age : "+obj.age);
+
+    //second way
+    var obj = {
+            firstname : "Peter parker",
+            Age : 12
+    }
+    var fname = "firstname"
+    var age = "Age";
+    document.write("<br>Name : "+obj[fname]);
+    document.write("<br>Age : "+obj[age]);
+
+    //Third way
+    var obj = {
+            firstname : "Jhon Doe",
+            Age : 14
+    }
+    var fname = "firstname"
+    var age = "Age";
+    document.write("<br>Name : "+obj.firstname);
+    document.write("<br>Age : "+obj.Age);
+
+   //fourth way
+   obj["fname"] =  "Grey Parker"
+   obj["age"] = 46;
+   document.write("<br> Name : "+obj.fname);
+   document.write("<br> Age : "+obj.age);  
+
+   //fifth way 
+   var obj = {
+            const : "Jhon Doe",
+            Age : 14
+    }
+    document.write("<br>Name : "+obj.const);
+</script>

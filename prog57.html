@@ -1,0 +1,27 @@
+<!-- Create a constructor Student with properties name and marks.
+Add a prototype method result() that prints "Pass" if marks ≥ 40 otherwise "Fail". -->
+<script>
+        function student(name,marks){
+            this.name=name;
+            this.marks=marks;
+        }
+        student.prototype.result=function () {
+            if(this.marks >=40){
+            document.write("<br>name= "+this.name);
+            document.write("<br>marks= "+this.marks);
+            document.write("<br>Pass");
+            }
+            else{
+            document.write("<br>name = "+this.name);
+            document.write("<br>marks = "+this.marks);
+            document.write("<br>fail");
+            }
+            
+        }
+        // var brand=prompt("Enter car brand ") ;
+        // var model=prompt("Enter car model");
+        var obj1=new student(name=prompt("Enter student name obj1"), marks=prompt("Enter marks"));
+        var obj2=new student(name=prompt("Enter student name obj2 "), marks=prompt("Enter marks"));
+           obj1.result();
+           obj2.result();
+    </script>

@@ -1,0 +1,45 @@
+<script>
+   var obj=[
+    {
+        Name : "Mukesh",
+        Age : "54",
+        Salary : 5000
+    }
+    ,
+    {
+        Name : "Suresh",
+        Age : "54",
+        Salary : 5000
+    }
+    ,
+    {
+        Name : "Dharmesh",
+        Age : "54",
+        Salary : 5000
+    }
+    ,
+    {
+        Name : "Rahul",
+        Age : "54",
+        Salary : 5000
+    }
+   ]
+   var table ="";
+  /*  table ="<center><table border='2' cellspacing='0' cellpadding='10'><caption>Person Details</caption><th>S.no</th><th>Name</th><th>Age</th><th>Salary</th>" 
+   for(i=0;i<obj.length;i++){
+       table += "<tr><td>"+(i+1)+"</td><td>"+obj[i].Name+"</td><td>"+obj[i].Age+"</td><td>"+obj[i].Salary+"</td></tr>";
+   }
+   table+="</table></center>" */
+table ="<center><table border='2' cellspacing='0' cellpadding='10'><caption>Person Details</caption><th>S.no</th><th>Name</th><th>Age</th><th>Salary</th>" 
+   var x=0;
+    for(var index in obj){
+    x++;
+    table+="<tr><td>"+x+"</td>"
+    for(var key in obj[index]){
+        table += "<td>"+obj[index][key]+"</td>"
+    }
+    table += "</tr>"
+   }
+   table+="</table></center>"
+   document.write(table);
+</script>

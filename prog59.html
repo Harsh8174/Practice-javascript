@@ -1,0 +1,14 @@
+<!-- Write a program to check whether the method belongs to the object itself or its prototype using hasOwnProperty(). -->
+ <script>
+    function fun(name){
+        this.name=name;
+      
+    }
+    fun.prototype.check=function () {
+       //  document.write("Prototype of object");
+    }
+    var obj=new fun('Harsh');
+     document.write(obj.hasOwnProperty('name'));
+     document.write()
+     document.write(obj.hasOwnProperty('check'));
+ </script>

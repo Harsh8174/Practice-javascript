@@ -1,0 +1,26 @@
+<script>
+var arr = [11,22,33,44,55,66];
+
+  document.write("Array Elements are : "+arr);
+   var result = arr.reduce((element,i)=>{
+          document.write("<br> Element : " +element+ "  i = "+i);
+          return element+i;
+    });
+    document.write("<br> Reuslt is :" +result);
+    document.write("<br> Type of result :  "+typeof result);
+
+    var result = arr.slice(2,3); //starting from index = 2 & ending index = 6 - 3 = 3 (3 is not included) one lesser will be included ,so 2 is included.  
+     document.write("<br> Result : "+result);
+     var result = arr.slice(2,4);//starting from index =2 & ending index = lengthofarr - 4 = 6-2 = 4 (is not included), so 3 ending index.
+                                 //index 2 =33, index 4-1 = 44 = 33,44 
+    document.write("<br> Result : "+result);
+     var result = arr.slice(1,5); //index 1=22 , index 5-1 = 55 = 22,33,44,55
+    document.write("<br> Result : "+result);
+
+   var result = arr.splice(2,5);
+   document.write("<br> Result :"+result);
+
+   var result = arr.splice(1,0,1000);
+   document.write("<br> Result :"+result);
+
+</script>

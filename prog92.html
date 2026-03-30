@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script>
+
+    var obj ={
+      "name":"Harsh",
+      "age":54
+    }
+    var jsonstr=JSON.stringify(obj);
+  
+  function myfun(){
+    var clickme=document.getElementById("p1");
+    var xttp=new XMLHttpRequest();    
+  var method="POST"
+  var url="https://jsonplaceholder.typicode.com/users"
+  var async=true;
+    
+  xttp.open(method,url,async);
+  xttp.setRequestHeader("Content-Type","application/json");
+  xttp.send(jsonstr);
+
+  xttp.onreadystatechange= function(){
+        if(xttp.readyState==4 && xttp.status==201){
+            
+           var cv = JSON.parse(xttp.responseText);
+           document.write(cv.id);
+           document.write(cv.name);
+           document.write(cv.age);
+          }
+  }
+}
+  </script>
+</head>
+<body>
+  <button onclick="myfun()">Clickme</button>
+  <p id="p1"></p>
+</body>
+</html>
+
+

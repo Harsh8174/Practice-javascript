@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #outerbox
+        {
+            height: 500px;
+            width: 800px;
+            margin: auto;
+            background-color: crimson;
+            border: 2px solid black;
+            font-family: cursive;
+        }
+        #box1{
+            margin-left: 280px;
+            font-size: 30px;
+        }
+         #box2{
+            margin-left: 280px;
+            font-size: 30px;
+            padding-top: 20px;
+        }
+         #box3{
+            margin-left: 180px;
+            padding-top: 20px;
+        }
+        button{
+            width: 150px;
+            padding:10px;
+        }
+    </style>
+    
+</head>
+<body>
+    <div id="outerbox">
+       <center><h2>Stop Watch</h2></center>
+       <br>
+       <div id="box1">
+        <span>min&nbsp;:&nbsp;</span>
+        <span>sec&nbsp;:&nbsp;</span>
+        <span>milli</span>
+       </div>
+       <div id="box2">
+        <span id="min">00&nbsp;&nbsp;:&nbsp;</span>
+        <span id="sec">00&nbsp;&nbsp;:&nbsp;</span>
+        <span id="milli">00</span>
+       </div>
+       <div id="box3">
+        <button id="start" >Start</button>
+        <button id="stop">Stop</button>
+        <button id="reset" >Reset</button>
+       </div>
+    </div>
+    <script>
+       var start=document.getElementById("start");
+       var stop=document.getElementById('stop');
+       var reset=document.getElementById('reset');
+       var min=document.getElementById("min");
+       var sec=document.getElementById('sec');
+       var milli=document.getElementById('milli');
+       var mincount=0;seccount=0;millicount=0,watch=false;
+       start.addEventListener("click",function(){
+                    watch=true;
+                    stopwatch();
+                    start.innerHTML="Start";
+                    stop.innerHTML="Stop";
+       });
+       stop.addEventListener('click',function() {
+                    watch=false;
+                if(mincount!=0||millicount!=0||seccount!=0){
+                    start.innerHTML="resume";
+                    stop.innerHTML="pause";
+                }    
+       })
+       reset.addEventListener('click',function(){
+                  watch=false;
+                  min.innerHTML="00&nbsp;&nbsp;:&nbsp;";
+                  sec.innerHTML="00&nbsp;&nbsp;:&nbsp;";
+                  milli.innerHTML="00";
+                  mincount=0;
+                  seccount=0;
+                  millicount=0;
+       })
+       function stopwatch(){
+             if(watch==true){
+                millicount++;
+                if(millicount==99){
+                    seccount++;
+                    millicount=0;
+                    if(seccount==59){
+                        mincount++
+                        seccount=0;
+                        min.innerHTML=min.innerHTML=(mincount<10)?"0"+mincount+"&nbsp;&nbsp;:&nbsp;" : mincount+"&nbsp;&nbsp;:&nbsp;";
+                    }
+                    sec.innerHTML=(seccount<10)?"0"+seccount+"&nbsp;&nbsp;:&nbsp;" : seccount+"&nbsp;&nbsp;:&nbsp;";
+                }
+                milli.innerHTML= millicount;
+             }
+             setTimeout(stopwatch,10);
+       }
+    </script>
+</body>
+</html>

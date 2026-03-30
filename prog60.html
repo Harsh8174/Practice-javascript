@@ -1,0 +1,23 @@
+<!-- Create constructor Rectangle(length, width).
+Add prototype method area() to calculate area. -->
+
+<script>
+  function Rectangle (length,width){
+      this.length=5;
+      this.width=6;
+      document.write("<br>length = "+this.length);
+      document.write("<br>Width = "+this.width);
+      this.area=()=>{
+        document.write("<br>Area of Rectangle using object property = "+(this.length*this.width));
+         document.write("<br>Area of Rectangle using local variable = "+(length*width));
+      }
+  }
+
+
+ Rectangle.prototype.area=function(length,width){
+       document.write("<br>Area of Rectangle using prototype= "+(length*width));
+ }
+   var obj=new Rectangle(5,3);
+   obj.area(5,3);
+   obj.area();
+</script>

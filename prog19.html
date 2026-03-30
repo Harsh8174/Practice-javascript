@@ -1,0 +1,30 @@
+<script>
+    function check(){
+        var num=prompt("Enter number");
+        if(isNaN(num) || num==null){
+            alert("Enter valid number");
+        }
+        else{
+         var i=num;
+         var rev="";
+         while(i!=0)
+         {
+            //var rev="";
+            var x=i%10;
+            rev+=x;
+            var y=parseInt(i/10);
+            i=y;
+         }
+        if(rev==num){
+             document.write("Palindrome");
+          }
+          else
+          {
+            document.write("isnot pal");
+          //   check();
+          }
+        }
+    }
+
+    check();
+</script>

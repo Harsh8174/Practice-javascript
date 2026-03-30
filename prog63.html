@@ -1,0 +1,38 @@
+<script>
+    var arr = [11,22,33,44,55,66]
+    document.write("Elements : "+arr);
+
+   var result = arr.forEach((element)=>{
+     if (element%2){
+        return element;
+     }
+   }) 
+document.write("<br>result : "+result);
+document.write("<br>result :"+typeof result);
+   //foreach always return undefined result
+
+   var result = arr.map((element)=>{
+     if (element%2==0){
+        return element;
+     }
+   }) 
+document.write("<br>result : "+result);
+document.write("<br>result :"+typeof result);
+
+var result = arr.filter((element)=>{
+     if (element%2==0){
+        return element;
+     }
+   }) 
+document.write("<br>result : "+result);
+document.write("<br>result :"+typeof result);
+
+var result = arr.find((element)=>{
+     if (element%2==0){
+        return element;
+     }
+   }) 
+document.write("<br>result : "+result);
+document.write("<br>result :"+typeof result);
+</script>
+

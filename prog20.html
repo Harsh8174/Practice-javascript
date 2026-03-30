@@ -1,0 +1,27 @@
+<!---Write a program to count digits in a number.-->
+<script>
+    function myfun(){
+        var num=parseInt(prompt("Enter Number :"));
+        //var i=num;
+        // for(i=num;i!=0;i++){
+           
+        //     i=parseInt(num/10);
+        //     n=0; 
+        //     y=n++;
+        // }
+        var i=num;
+        var x=0;
+        if(i==0){
+            x++;
+        }
+        else{
+        while(i!=0){
+            i=parseInt(i/10);
+            x++;
+        }
+    }
+        document.write("number of digits :"+x);
+
+    }
+    myfun();
+    </script>

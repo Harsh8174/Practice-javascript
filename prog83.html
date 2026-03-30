@@ -1,0 +1,60 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #outerbox{
+            border: 2px solid black;
+            width: 800px;
+            height: 500px;
+            position: relative;
+            margin: auto;
+        }
+        img{
+            height: 500px;
+            width: 800px;
+        }
+   </style>
+   <script>
+    var x=0;
+  /* setInterval( function slider(){
+    var img=document.getElementById("img1");
+         x++;
+         if(x==1){
+            img.src = "Images/img2.jpg";
+        }else if(x==2){
+             img.src = "Images/img3.jpg";
+        }else if(x==3){
+             img.src = "Images/img4.jpg";
+        }else if(x==4){
+            img.src="Images/img1.jpg";
+            x=0;
+        }
+          
+   },60000) */
+   function slider(){
+    var img=document.getElementById("img1");
+         x++;
+         if(x==1){
+            img.src = "Images/img2.jpg";
+        }else if(x==2){
+             img.src = "Images/img3.jpg";
+        }else if(x==3){
+             img.src = "Images/img4.jpg";
+        }else if(x==4){
+            img.src="Images/img1.jpg";
+            x=0;
+        }
+   }
+   setInterval(slider,1000);
+   </script>
+</head>
+<body>
+    <div id="outerbox">
+     <img id="img1" onload="setInterval()" src="Images/img1.jpg">  
+     
+    </div>
+</body>
+</html>

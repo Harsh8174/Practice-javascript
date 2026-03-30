@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Script>
+      var ms=0;
+      var s=0;
+      var m=0
+      var timer;
+      function start(){
+           timer = setInterval(run,10);
+      }
+      function run(){
+        ms++;
+        if(ms==100){
+            ms=0;
+            s++;
+         } if(s==60){
+                s=0;
+                m++;
+            }
+            document.getElementById('milliseconds').innerHTML=ms;
+            document.getElementById('seconds').innerHTML=s;
+            document.getElementById('minutes').innerHTML=m;
+        }
+      function stop(){
+        clearInterval(timer);
+      }
+      function reset(){
+        clearInterval(timer);
+        s=0;
+        ms=0;
+        m=0;
+         document.getElementById('milliseconds').innerHTML=ms;
+            document.getElementById('seconds').innerHTML=s;
+            document.getElementById('minutes').innerHTML=m;
+      }
+    </Script>
+</head>
+<body>
+    <h2>Stop Watch</h2>
+    <span id="minutes">0</span>
+    <span id="seconds">0</span>
+    <span id="milliseconds">0</span>
+    <br><br>
+    <button onclick="start()">Start</button>
+    <button onclick="stop()">Stop</button>
+    <button onclick="reset()">Reset</button>
+</body>
+</html>

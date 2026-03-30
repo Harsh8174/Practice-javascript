@@ -1,0 +1,26 @@
+<script>
+function number(){
+    var rows = prompt("Enter number of rows :");
+
+    for(let i=1;i<=rows;i++)
+    {  
+        // spaces
+        for(let j=1;j<=rows-i;j++){
+            document.write("&nbsp;&nbsp;");
+        }
+
+        // stars
+        for(let k=1;k<=2*i-1;k++)
+        {
+            document.write("*");
+        }
+
+        document.write("<br>");
+    }
+}
+
+number();
+</script>
+   *
+  * *
+* * * *

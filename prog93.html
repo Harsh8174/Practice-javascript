@@ -1,0 +1,27 @@
+<script>
+    document.write("<pre>"); // 1. Start the 'preformatted' block
+
+for(var i=1; i<4; i++){
+    var str="";
+    var j=1;
+    while(j < (4-i)){
+        str += " "; // 2. Use a regular space here!
+        j++;
+    }
+    
+    var k=1;
+    while(k <= i){
+        str += "*";
+        k++;
+    }
+    document.write(str + "\n"); // 3. Use \n (new line) instead of <br>
+}
+
+document.write("</pre>"); // 4. Close the block
+
+</script>
+<!-- 
+     *
+    **
+   *** 
+-->

@@ -1,0 +1,17 @@
+<!---Progrm to check that whether number is prime or not-->
+<script>
+function prime(){
+    var num1 = parseInt(prompt("Enter number:"));
+    var i;
+
+    for(i=2;i<=num1/2;i++){
+        if(num1%i==0){
+            document.write("Not Prime");
+        }
+    }
+
+    document.write("Prime Number");
+}
+
+prime();
+</script>

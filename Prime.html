@@ -1,0 +1,40 @@
+<script>
+    function checkprime(){
+        var num=parseInt(prompt("Enter number to check number"));
+        let isprime=true;
+        if(num==1 || num<0){
+            alert ("Number is not prime");
+        }
+        else
+        {
+           /*  for(var i=2;i<num/2;i++){
+                // num/2 : no number will divide the number greater than its half
+                if(num%i==0){
+                    isprime=false;
+                }
+            }   
+                if(isprime){
+                        alert("number is  prime");
+                    }
+                    else{
+                        alert("Number is not prime");
+                    }
+                
+            } */
+     isprime=true;
+      for(var i=2;i<num;i++){
+        if(num%i==0){
+            isprime=false;
+        }
+      }
+      if(isprime){
+        alert("number is prime");
+      }
+      else{
+        alert("number is not prime");
+      }
+        }
+    }
+
+    checkprime();
+</script>

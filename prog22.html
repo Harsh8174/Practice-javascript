@@ -1,0 +1,41 @@
+<script>
+function Armstrong(){
+    var num=parseInt(prompt("Enter the Number"));
+    var i=num;
+    var x=0;
+    if(i==0){
+        var s = 1;
+        document.write("Number of digits : " +s);
+    }
+    else
+    {
+    while(i!=0){
+        i=parseInt(i/10);
+        x++;
+    }
+    //document.write("Number of digits :"+x+"<br>");
+    var j=num;
+    var k=0;
+    var z=0;
+    var Add=0;
+    while(j!=0)
+    {
+       //j=parseInt(j/10); 
+       k=j%10;
+       z=Math.pow(k,x);
+       document.write("z="+z+"<br>");
+       Add+=z;
+       j=parseInt(j/10);
+    }
+    document.write("Add = "+Add+"<br>");
+    if(Add==num){
+        document.write("Number is armstrong");
+    }
+    else{
+        document.write("Number is not armstrong");
+    }
+}
+}
+Armstrong();
+
+    </script>

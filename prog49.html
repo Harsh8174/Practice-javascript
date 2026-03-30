@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Swap</title>
+    <style>
+        #outerbox{
+            height: 600px;
+            width:800px;
+            border: 2px solid black;
+            margin: auto;
+        }
+        #innerbox1{
+            height:400px;
+            width:800px;
+            margin: auto;
+        }
+        #innerbox2{
+            padding: 20px;
+            padding-top: 10px;
+        }
+        #innerbox21{
+            height:150px;
+            width:200px;
+            border: 1px solid black;
+            float: left;
+            margin-left: 20px;
+        }
+        #innerbox22{
+            height:150px;
+            width:200px;
+            border: 1px solid black;
+            float: left;
+             margin-left: 60px;
+        }
+        #innerbox23{
+            height:150px;
+            width:200px;
+            border: 1px solid black;
+            float: left;
+             margin-left: 60px;
+        }
+        #biggerimage{
+             height:400px;
+            width:800px;
+        }
+        #smallerimage{
+            height:150px;
+            width:200px;
+        }
+    </style>
+    <script>
+        function swap(obj){
+            var biggerimage=document.getElementById("biggerimage");
+            // var smallerimg=document.getElementById('smallerimage');
+            var temp;
+            temp=biggerimage.src;
+            biggerimage.src=obj.src;
+            obj.src=temp;
+
+        }
+    </script>
+</head>
+<body>
+    <div id="outerbox">
+        <div id="innerbox1"><img id="biggerimage" src="Images/img1.jpg"></div>
+        <hr>
+        <div id="innerbox2"> 
+        <div id="innerbox21"><img id="smallerimage" src="Images/img2.jpg" onclick="swap(this)"></div>
+        <div id="innerbox22"><img id="smallerimage" src="Images/img3.jpg" onclick="swap(this)"></div>
+        <div id="innerbox23"><img id="smallerimage" src="Images/img4.jpg" onclick="swap(this)"></div>
+    </div>
+    </div>
+</body>
+</html>

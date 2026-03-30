@@ -1,0 +1,25 @@
+<script>
+    var arr = [311,822,533,944,455,666]
+    document.write("Elements : "+arr);
+
+arr.push('88');
+document.write("<br>"+""+arr);
+arr.unshift('00');
+document.write("<br>"+""+arr);
+arr.pop();
+document.write("<br>"+""+arr);
+arr.shift();
+document.write("<br>"+""+arr);
+
+var result = arr.sort((a,b)=>{
+    return a-b;
+})
+
+document.write("<br>arr = "+result);
+
+var result = arr.sort((a,b)=>{
+    return b-a;
+})
+
+document.write("<br>arr = "+result);
+</script>

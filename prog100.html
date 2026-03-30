@@ -1,0 +1,41 @@
+<!-- concept of promises -->
+<script>
+   function myfun(){
+     return new Promise((x,y)=>{
+            x("i am called");
+        })
+     
+   }
+   function myfun1(){
+    return new Promise((x,y)=>{
+            x("i am called");
+        })
+   }
+   function myfun2(){
+    return new Promise((x,y)=>{
+            y("reject am called");
+     })
+   }
+
+   var x=myfun();
+   x.then((value)=>{
+    console.log(value);
+   })
+   x.catch((value)=>{
+    console.log(value);
+   })
+    var x=myfun1();
+    x.then((value)=>{
+    console.log(value);
+   })
+   x.catch((value)=>{
+    console.log(value);
+   })
+   var x=myfun2();
+   x.then((value)=>{
+    console.log(value);
+   })
+   x.catch((value)=>{
+    console.log(value);
+   })
+</script>

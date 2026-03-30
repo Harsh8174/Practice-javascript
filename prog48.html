@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function username(){
+             var username=document.getElementById('username');
+             var udisplay=document.getElementById('udisplay');
+             var reg=/^[A-Z][A-Za-z]*$/;
+             if(username.value == "")
+             {
+                udisplay.innerHTML="Username Required";
+                udisplay.style.color="blue";
+                return false;
+            } else
+            if(reg.test(username.value)){
+                udisplay.innerHTML="valid";
+                udisplay.style.color="crimson";
+                return true;
+            }else
+            {
+                udisplay.innerHTML="Invalid[Must Start With Capital Letter] ";
+                udisplay.style.color="crimson";
+                return false;
+            }
+        }
+        function usernumber(){
+             var usernumber=document.getElementById('usernumber');
+             var undisplay=document.getElementById('undisplay');
+             var reg=/^[6789][0-9]{9}/
+             if(usernumber.value=="")
+             {
+                undisplay.innerHTML="Number Required";
+                undisplay.style.color="blue";
+                return false;
+             }
+             else 
+             if(reg.test(usernumber.value)){
+                undisplay.innerHTML="Valid";
+                undisplay.style.color="crimson";
+                return true;
+             }
+             else{
+                undisplay.innerHTML="Invalid [must be 10 digit/start with '6','7','8','9']";
+                undisplay.style.color="crimson";
+                return false;
+             }
+         }
+        function validate(){
+            var Username= username();
+          var udisplay=document.getElementById('udisplay');
+            var Usernumber= usernumber();
+           var undisplay=document.getElementById('undisplay');
+            if(Username==true && Usernumber==true)
+        {    
+             return true;
+        }else{
+        
+            return false;
+        }
+    
+       }      //return false;
+        
+    </script>
+</head>
+<body>
+    <form action="welcome.html" onsubmit="return validate()">
+        <input id="username" onkeyup="username()"  type="text" placeholder="Enter Username Here :">
+        <span id="udisplay" style="color: red;" >*</span><br><br>
+       
+        <input id="usernumber" onkeyup="usernumber()" type="text" placeholder="Enter Number Here :">
+        <span id="undisplay"  style="color: red;" >*</span><br><br>
+
+        <input type="submit">
+    </form>
+</body>
+</html>

@@ -1,0 +1,104 @@
+Object creation in JavaScript :
+
+There are three ways to create object in javascript :-
+
+1.Using new keyword with constructor function
+   var obj = new calculate()
+
+2.Using Constructor function only 
+   var obj = calculate()
+
+3.Using New keyword and constructor function
+    new calculate();
+
+What is Constructor Function?
+ The Constructor function is a function wich consist of properties and methods of its object, all the object using the constructor function will acquired all this properties and method directly.
+
+             Example of contruction function -
+                                           function calculate(){
+                                             var name;--->local variable not a property.
+
+-->In order to define properties for object we always use this keyword.
+                                              this.name;
+                                              this.age;
+                                              this.cal=()=>{};//object method 
+                                            }
+
+                          creating object using this constructor - var obj=new calculate()
+                                                                      obj.name="Harsh";
+                                                                       obj.age="23"
+
+Prototype in JavaScript -
+
+The prototype  are the properties of constructor function which are not defined inside constructor body, the prototype properties are not directly acquired by  objects of that constructor , instead we use prototype object of that constructor to share the prototype properties to created object of that constructor.
+
+                                for ex = calculate.prototype.address="Indore"//prototype properties.
+                                         calculate.prototype.address=function(){}//prototype function.
+
+ 
+what  is call back function?
+
+The call back are the function in javascript which passed as an argument inside another function and will be repeatedly executed by that function as per it's need.
+
+               Two Points to remember with callback function:-
+
+                    1. Call back Arrow function with curly braces --->it is mandatory to write return statement.
+    
+ Incase if we forgot to write return statement, it will return "undefined" as result.
+
+
+                    2.Call back Arrow function without curly braces ---->not require return statement.,javascript automatically return result.
+
+         
+Array in javascript -
+
+Array in javascript is a object which is a heterogeneous,ordered and indexed collection of elements.
+
+Heterogeneous - elements with different data types.
+ordered - store the element in a way in whicjh they inserted.
+indexed - every element in array is assigned with index.
+
+array is non-primitive datatype which mutable.
+
+Three ways to create  array -
+1.Array literal 
+2.using new keyword with array constructor(Array(//elements passed here)it is array constructor function)  
+3.using Array constructor only.
+
+Loops other than for,while,dowhile
+
+1.For index in arr --->iterates over index of array
+   for(var index in arr)
+
+2.For value of arr --->iterates over value of array
+    for (var value of arr)
+
+Method in array-:
+ 
+1.forEach()- it takes callback function as argument perform action, foreach merthod always return "undefined" result even after presence of return statement.
+
+2.Mapfunction ()-it takes callback as argument, in result it return new array object. it is mandatory to write return statement in callback in case of map function to avoid result as 'undefined value'.
+
+3.filter - same as mapfunction , but keep only those Element in new array which statisfies the condition.
+
+4.Find - It will not return new array , it will only return element from previous array.
+
+5.sort-arr.sort()sort based on first value of elements,
+arr.sort((a,b)=>{return a-b}-->Ascending)(a,b)=>{return b-a}--->descending) 
+6.push -arr.push(element)-to end of array
+7.pop--arr.pop()---pop element from end
+8.shift---arr.shift()---->pop element from start
+9.unshift---arr.unshift()-->push element to start of array.
+10.reduce---arr.reduce((a,b)=>{return}
+11.slice---->arr.slice(2,3) start from index 2 and end to 3
+12.join
+13.splice
+14.Array.isarray()
+15.concat
+
+
+
+
+
+ 
+                               

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+function series()
+{
+    var n = document.getElementById("num").value;
+    var term = 1;
+    var result = "";
+
+    for(var i=1; i<=n; i++)
+    {
+        result = result + term + " ";
+        term = term * 2;
+    }
+
+    document.getElementById("res").innerHTML = result;
+}
+</script>
+</head>
+
+<body>
+
+Enter number of terms:
+<input type="number" id="num"><br><br>
+
+<button onclick="series()">Print Series</button>
+
+<p id="res"></p>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<script>
+
+    /*  GCD - Greatest common divisor between two or more numbers
+         for - 12 - 1,2,3,4,6,12
+               8 - 1,2,4,8
+         common factors - 1,2,3,4
+         GCD - 4
+
+         Short Trick - using euclidean algorithm
+         1.Divide the larger with smaller number
+            12/8 = 4 remainder
+         2.Divied the smaller with obtained remainder   
+            8/4 = 0 remainder
+         3.continue until we not get remainder
+         4.last non -zero remainder will be GCD 
+            GCD = 4  
+    */
+    /*   function GCD(){
+        var num1=parseInt(prompt("Enter first Number"));
+        var num2=parseInt(prompt("Enter Second Number"));
+if(num1>num2)
+         {
+          var x = num1 % num2;
+          if(x!=0){
+          while(x>0){
+            num1=num2;
+            num2=x;
+           x= num1%x;
+           if(x!=0){
+            var z=x;
+           }
+            }
+           document.write("Gcd of =" +z);
+        }
+        else
+        {
+            document.write("Gcd of = "+num2);
+        }
+          }
+else{
+          var x = num2 % num1;
+          if(x!=0){
+          while(x>0){
+            num2=num1;
+            num1=x;
+           x= num2%x;
+           if(x!=0){
+            var z=x;
+           }
+            }
+           document.write("Gcd of =" +z);
+        }
+        else
+        {
+            document.write("Gcd of = "+num1);
+        }
+         }
+      }
+      
+    GCD(); */
+
+    // optimized code
+    function GCD() {
+    var num1 = parseInt(prompt("Enter first number"));
+    var num2 = parseInt(prompt("Enter second number"));
+
+    while (num2 != 0) {
+        var temp = num2;
+        num2 = num1 % num2;
+        num1 = temp;
+    }
+
+    document.write("GCD = " + num1);
+}
+
+GCD();
+</script>

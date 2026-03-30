@@ -1,0 +1,30 @@
+<script>
+    var num1=parseInt(prompt("Enter the first number"));
+    var num2=parseInt(prompt("Enter second number"));
+    
+    
+     for(var i=num1;i<num2;i++){
+      var isprime=true;
+        for(var j=2;j<num2;j++){
+            if(j!=i){
+                if(i%j==0){
+                    isprime=false;
+                }
+            }
+        }
+        if(isprime){
+            document.write("<br>prime numbers : "+i);
+        }
+        // else{
+        //       document.write("<br>Not prime numbers : "+i);
+        // }
+     }
+    
+     /* i=2, j=2
+        2!=2
+        j++;
+        2!=3
+        2%3==0--false
+        2%3==0--false
+          */
+</script>

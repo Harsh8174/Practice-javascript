@@ -1,0 +1,31 @@
+<script>
+
+function star()
+{
+    var rows = prompt("Enter number of rows :");
+
+    if(rows==null || isNaN(rows)){
+        alert("Please enter valid number !");
+    }
+    else{
+
+        for(let i=1;i<=rows;i++){
+
+            // spaces
+            for(let j=1;j<=rows-i;j++){
+                document.write("&nbsp;&nbsp;");
+            }
+
+            // stars
+            for(let k=1;k<=i;k++){
+                document.write("*");
+            }
+
+            document.write("<br>");
+        }
+    }
+}
+
+star();
+
+</script>

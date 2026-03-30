@@ -1,0 +1,22 @@
+<script>
+var a = parseInt(prompt("Enter a number"));
+var original = a;
+var reverse = 0;
+var x;
+
+while(a != 0)
+{
+    x = a % 10;        //323%10=3 ,32%10=2,3%10=3 // get last digit
+    reverse = reverse * 10 + x; //0*10+3=3,3*10+2=32,32*10+3=323
+    a = parseInt(a / 10);//32,3,0
+}
+
+if(original == reverse)
+{
+    document.write("Palindrome Number");
+}
+else
+{
+    document.write("Not a Palindrome Number");
+}
+</script>

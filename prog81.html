@@ -1,0 +1,65 @@
+<!-- <script>
+    var i;
+    document.write(i);
+    i=50;
+
+    x=60;
+    document.write("<br>hoisted x : "+60);
+    var x;
+
+</script> -->
+
+<!-- <script>
+    document.write(i);
+    var i;
+</script> 
+<script>
+    i=50;
+     document.write(i);
+</script> 
+ -->
+
+ <script>
+
+     
+    //document.write(i);
+    document.write("<br>undefined of x as it is declered with var : "+x);
+    // document.write(i);//---it is block scopic so output not printed
+     {
+        let i;
+        var x;
+        document.write("<br>blockscopic let i = "+i);
+        i=40;
+     }
+     var a=50;
+     var b=60;
+     document.write("<br> a declare with var as global : "+a);
+         document.write("<br> b declare with var as global: "+b);
+     {
+         let a=40;
+         var b= 12;
+         document.write("<br> a declare with let : "+a);
+         document.write("<br> b declare with var : "+b);
+     }
+    document.write("<br><br>outside block again printing a and b")
+     document.write("<br> a declare with var as global : "+a);
+         document.write("<br> b declare with var as global: "+b);
+
+function myfun(){
+    var a=456;
+    let b=233;
+    document.write("<br> a declare with let inside fucntion : "+a);
+    document.write("<br> b declare with let inside function: "+b);
+    // var x=456;
+    // var z=233;
+    // document.write("<br> a declare with let inside fucntion : "+a);
+    // document.write("<br> b declare with let inside function: "+b);
+}
+  myfun();
+  document.write("<br><br>outside function block again printing a and b")
+     document.write("<br> a declare with var as global : "+a);
+         document.write("<br> b declare with var as global: "+b);
+
+       
+ </script>
+

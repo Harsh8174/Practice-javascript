@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+var x = 0;
+
+function countKeys(){
+    x++;
+    document.getElementById("demo").innerHTML = "Keys pressed: " + x;
+}
+</script>
+</head>
+
+<body>
+
+<input type="text" onkeypress="countKeys()">
+
+<p id="demo">Keys pressed: 0</p>
+
+</body>
+</html>

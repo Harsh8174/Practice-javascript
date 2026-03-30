@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #outterbox{
+            margin: auto;
+            height:500px;
+            width:800px;
+            border: 2px solid black;
+            background-color: burlywood;
+
+        }
+       #innerbox1{
+        height:470px;
+        width:800px;
+         border: 1px solid black;
+       }
+       #image{
+        height:470px;
+        width:800px;
+       }
+       #innerbox2{
+        padding: 5px;
+        margin-left: 350px;
+       }
+    </style>
+    <script>
+         var count=500;
+         var count1=470;
+         var width=800;
+         var margin=350;
+         var c=0;
+        function Zoomin(){
+            var outterbox=document.getElementById('outterbox');
+            var innerbox1=document.getElementById('innerbox1');
+            var image=document.getElementById('image');
+            var innerbox2=document.getElementById('innerbox2');
+            count+=20;
+            count1+=20;
+            width+=20;
+            //innerbox2 for aligning button
+            margin+=20;
+            c=count;
+         //   console.log("c="+c+"\n")
+          //height
+          outterbox.style.height=c+ "px";
+          innerbox1.style.height=count1+ "px";
+          image.style.height=count1+ "px";
+          innerbox2.style.height=c+ "px";
+          //width
+          outterbox.style.width=width+ "px";
+          innerbox1.style.width=width+ "px";
+          image.style.width=width+ "px";
+          innerbox2.style.width=width+ "px";
+          innerbox2.style.marginLeft=margin+ "px";
+            
+        }
+         function Zoomout(){
+            var outterbox=document.getElementById('outterbox');
+            var innerbox1=document.getElementById('innerbox1');
+            var image=document.getElementById('image');
+             var innerbox2=document.getElementById('innerbox2');
+            count-=20;
+            count1-=20;
+            c=count;
+             width-=20;
+            //innerbox2 for aligning button
+            margin-=20;
+         //   console.log("c="+c+"\n")
+          outterbox.style.height=c+ "px";
+           innerbox1.style.height=count1+ "px";
+          image.style.height=count1+ "px";
+          innerbox2.style.height=c+ "px";
+           
+           //width
+          outterbox.style.width=width+ "px";
+          innerbox1.style.width=width+ "px";
+          image.style.width=width+ "px";
+          innerbox2.style.width=width+ "px";
+          innerbox2.style.marginLeft=margin+ "px";
+        }
+    </script>
+</head>
+<body>
+    <div id="outterbox">
+     <div id="innerbox1">
+     <img src="Images/img1.jpg" id="image">
+     </div>  
+    <div id="innerbox2">
+     <button id="plus" onclick="Zoomin()">+</button>
+     <button id="minus" onclick="Zoomout()">-</button>
+    </div>
+    </div>
+    
+   
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function myfun(){
+        var xttp = new XMLHttpRequest();
+        var method="GET";
+        var url = "https://jsonplaceholder.typicode.com/users";
+        var async_status = true; 
+        xttp.open(method,url,async_status);
+        xttp.send();
+       
+        xttp.onreadystatechange=function(){
+               
+            if(xttp.readyState==4 && xttp.status==200)
+                 {
+                var data = JSON.parse(xttp.responseText);
+                var id = document.getElementById("userid");
+                console.log(data);
+                console.log(id.value)
+                for(var index in data){
+                    for(var key in data[index]){
+                        if(typeof key != 'object'){
+                            if(key=="id"){
+                                  if(data[index][key] == id.value){
+                                document.getElementById('username').innerHTML="<br>"+"Name : "+data[index]["name"];
+                                 document.getElementById('userphonenumber').innerHTML="<br>"+"Phone : "+data[index]["phone"];
+                                  }
+                                }
+                                }
+                    }
+                }       
+                 }
+        }
+    }
+</script>
+
+<body>
+    <input id="userid" placeholder="Enter User Id Here">
+    <br>
+    <button onclick="myfun()">Get User</button>
+    <span id="username"></span>
+    <span id="userphonenumber"></span>
+</body>
+</html>
